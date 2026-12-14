@@ -1,6 +1,6 @@
 # Code_Advent_26
 
-My solutions for [Advent of Code 2026](https://adventofcode.com/2026) in C++20 - ongoing (the event ends on 12.12.26).
+My solutions for [Advent of Code 2026](https://adventofcode.com/2026) in C++20 - finished (the event ended on 12.12.26, but still accepts submissions). This repo is an in-progress and will contain all solutions in early January. I have six done as of 13.12 but have been proritising other projects, and don't want to upload out of order
 
 Does NOT contain input files or puzzle statements, per the rules of Advent of Code.
 
